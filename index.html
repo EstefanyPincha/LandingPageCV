@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Asegura que el sitio sea responsive -->
+
+    <title>Currículum</title>
+
+    <!-- Icono de la pestaña -->
+    <link rel="icon" type="image/png" href="./imagenes/logoCV.png">
+
+    <!-- Conecta con Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    
+
+    <nav class="navbar">
+        <div class="logo">
+            <span>EP</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#educacion">Educación</a></li>
+            <li><a href="#contacto" class="btn-nav">Contacto</a></li>
+        </ul>
+    </nav>
+
+ 
+
+    <header id="inicio" class="hero">
+
+        <div class="blur blur1"></div>
+        <div class="blur blur2"></div>
+
+        <div class="contenedor">
+            <div class="hero-contenido">
+
+                <!-- COLUMNA IZQUIERDA -->
+                <div class="hero-texto">
+
+                    <div class="hero-eyebrow">
+                        <span class="dot"></span>
+                        <span>Ingeniería en Software · ESPE</span>
+                    </div>
+
+                    <div class="hero-nombre">
+                        <p class="saludo">Hola, soy</p>
+                        <h1>
+                            <span class="nombre-claro">Estefany</span>
+                            <span class="nombre-acento">Pincha</span>
+                        </h1>
+                    </div>
+
+                    <p class="hero-descripcion">
+                        Diseñadora y estudiante apasionada
+                        por crear experiencias digitales modernas,
+                        accesibles y visualmente atractivas.
+                    </p>
+
+                    <div class="hero-botones">
+                        <a href="#contacto" class="btn-primario">
+                            <i class="fa-solid fa-paper-plane" style="margin-right:8px;"></i>Contactar
+                        </a>
+                        <a href="#proyectos" class="btn-secundario">
+                            Ver proyectos
+                        </a>
+                    </div>
+
+                    
+
+                </div>
+
+                <!-- COLUMNA DERECHA -->
+                <div class="hero-derecha">
+
+                    <!-- Tarjeta: Stack -->
+                    <div class="hero-card">
+                        <p class="hero-card-label">Stack técnico</p>
+                        <div class="stack-tags">
+                            <span class="tag-purple">HTML</span>
+                            <span class="tag-blue">C++</span>
+                            <span class="tag-warm">Java</span>
+                            <span class="tag-purple">Python</span>
+                            <span class="tag-blue">MongoDB</span>
+                            <span class="tag-warm">CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta: Disponibilidad -->
+                    <div class="hero-card">
+                        <p class="hero-card-label">Estado actual</p>
+                        <div class="disponible-fila">
+                            <div class="disponible-dot"></div>
+                            <span>Disponible · Quito, Ecuador · Remoto</span>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta: Rol -->
+                    <div class="hero-card" style="display:flex; align-items:center; gap:20px;">
+                        <div style="width:52px; height:52px; border-radius:18px; background:linear-gradient(135deg,#9B8EC7,#BDA6CE); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+                            <i class="fa-solid fa-palette" style="color:white; font-size:22px;"></i>
+                        </div>
+                        <div>
+                            <div style="font-size:16px; font-weight:600; color:#4f4761;">Diseñadora Gráfica</div>
+                            <div style="font-size:14px; color:var(--color-parrafo);">Trofeos Sánchez · 2023 – Actualidad</div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+  
+
+    <section id="sobre-mi" class="sobre-mi">
+        <div class="contenedor">
+            <div class="titulo-seccion">
+                <span>Conóceme</span>
+                <h2>Sobre mí</h2>
+            </div>
+
+            <div class="sobre-grid">
+                <div class="sobre-texto">
+                    <h3>Desarrollo y diseño</h3>
+                    <p>Soy estudiante en Software interesada en desarrollo web, diseño visual y experiencia de usuario.</p>
+                    <p>Me considero una persona creativa, organizada y con facilidad para aprender nuevas tecnologías.</p>
+                    <p>Actualmente continúo fortaleciendo mis conocimientos.</p>
+                </div>
+
+                <div class="sobre-cards">
+                    <article class="card-info">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <h4>Universidad</h4>
+                        <p>Universidad ESPE</p>
+                    </article>
+                    <article class="card-info">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h4>Ubicación</h4>
+                        <p>Quito, Ecuador</p>
+                    </article>
+                    <article class="card-info">
+                        <i class="fa-solid fa-code"></i>
+                        <h4>Especialidad</h4>
+                        <p>Desarrollo Web</p>
+                    </article>
+                    <article class="card-info">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h4>Objetivo</h4>
+                        <p>Crecer profesionalmente en tecnología</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section id="habilidades" class="habilidades">
+        <div class="contenedor">
+            <div class="titulo-seccion">
+                <span>Conocimientos</span>
+                <h2>Habilidades Técnicas</h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                    <div class="skill-top">
+                        <h3>HTML5</h3>
+                        <span>65%</span>
+                    </div>
+                    <div class="barra"><div class="progreso html"></div></div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                    <div class="skill-top">
+                        <h3>C++</h3>
+                        <span>80%</span>
+                    </div>
+                    <div class="barra"><div class="progreso css"></div></div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-java"></i></div>
+                    <div class="skill-top">
+                        <h3>Java</h3>
+                        <span>75%</span>
+                    </div>
+                    <div class="barra"><div class="progreso java"></div></div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                    <div class="skill-top">
+                        <h3>Python</h3>
+                        <span>70%</span>
+                    </div>
+                    <div class="barra"><div class="progreso python"></div></div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <div class="skill-top">
+                        <h3>MongoDB</h3>
+                        <span>65%</span>
+                    </div>
+                    <div class="barra"><div class="progreso mongo"></div></div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                    <div class="skill-top">
+                        <h3>CSS</h3>
+                        <span>65%</span>
+                    </div>
+                    <div class="barra"><div class="progreso ui"></div></div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section id="proyectos" class="proyectos">
+        <div class="contenedor">
+            <div class="titulo-seccion">
+                <span>Portafolio</span>
+                <h2>Proyectos Académicos</h2>
+            </div>
+
+            <div class="proyectos-grid">
+
+                <article class="proyecto-card">
+                    <div class="icono-proyecto">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3>Sistema de Gestión de Estudiantes</h3>
+                    <p>Aplicación desarrollada con Java utilizando MVC, JFrame y MongoDB.</p>
+                    <div class="tecnologias">
+                        <span>Java</span>
+                        <span>MongoDB</span>
+                        <span>MVC</span>
+                    </div>
+                </article>
+
+                <article class="proyecto-card">
+                    <div class="icono-proyecto">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3>Landing Page Responsive</h3>
+                    <p>Diseño y desarrollo de una página moderna con HTML5 y CSS responsive.</p>
+                    <div class="tecnologias">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Responsive</span>
+                    </div>
+                </article>
+
+                <article class="proyecto-card">
+                    <div class="icono-proyecto">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3>Sistema de Control de Salud</h3>
+                    <p>Proyecto universitario desarrollado para análisis y gestión de datos.</p>
+                    <div class="tecnologias">
+                        <span>Java</span>
+                        <span>POO</span>
+                        <span>Base de Datos</span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="educacion" class="educacion">
+        <div class="contenedor">
+            <div class="titulo-seccion">
+                <span>Trayectoria</span>
+                <h2>Formación Académica</h2>
+            </div>
+
+            <div class="educacion-grid">
+
+                <article class="edu-card">
+                    <img src="./imagenes/Socrates.png" alt="Academy Socrates">
+                    <div class="edu-info">
+                        <span>2008 – 2010</span>
+                        <h3>Academy Sócrates</h3>
+                        <p>Educación Inicial</p>
+                    </div>
+                </article>
+
+                <article class="edu-card">
+                    <img src="./imagenes/EugenioEspejo.png" alt="Eugenio Espejo">
+                    <div class="edu-info">
+                        <span>2010 – 2023</span>
+                        <h3>Unidad Educativa - Eugenio Espejo</h3>
+                        <p>Educación Básica y Bachillerato</p>
+                    </div>
+                </article>
+
+                <article class="edu-card">
+                    <img src="./imagenes/ESPECampus.jpg" alt="ESPE">
+                    <div class="edu-info">
+                        <span>2023 – Actualidad</span>
+                        <h3>Universidad de las Fuerzas Armadas - ESPE</h3>
+                        <p>Software</p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section class="experiencia">
+        <div class="contenedor">
+            <div class="titulo-seccion">
+                <span>Experiencia</span>
+                <h2>Experiencia Profesional</h2>
+            </div>
+
+            <div class="experiencia-card">
+
+                <div class="exp-meta">
+                    <h3>Diseñadora Gráfica</h3>
+                    <p class="empresa">Trofeos Sánchez</p>
+                    <span class="periodo">2023 – Actualidad</span>
+                </div>
+
+                <div class="exp-logros">
+
+                    <div class="exp-logro-item">
+                        <div class="exp-logro-icono">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <div class="exp-logro-texto">
+                            <h4>Diseño gráfico personalizado</h4>
+                            <p>Creación de material visual adaptado a cada cliente, desde trofeos hasta piezas de comunicación institucional.</p>
+                        </div>
+                    </div>
+
+                    <div class="exp-logro-item">
+                        <div class="exp-logro-icono">
+                            <i class="fa-solid fa-vector-square"></i>
+                        </div>
+                        <div class="exp-logro-texto">
+                            <h4>Manejo de CorelDRAW</h4>
+                            <p>Diseño vectorial avanzado para producción impresa y grabado en diferentes materiales.</p>
+                        </div>
+                    </div>
+
+                    <div class="exp-logro-item">
+                        <div class="exp-logro-icono">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <div class="exp-logro-texto">
+                            <h4>Trabajo colaborativo y atención al cliente</h4>
+                            <p>Coordinación directa con clientes y equipo para asegurar entregas de calidad en tiempo.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="contacto" class="contacto">
+        <div class="contenedor">
+            <div class="titulo-seccion">
+                <span>Conversemos</span>
+                <h2>Contacto Profesional</h2>
+            </div>
+
+            <div class="contacto-grid">
+
+                <div class="info-contacto">
+                    <div class="item-contacto">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>estefany@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="item-contacto">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+593 939553000</p>
+                        </div>
+                    </div>
+                    <div class="item-contacto">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Quito, Ecuador</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="formulario">
+                    <div class="grupo-input">
+                        <input type="text" placeholder="Nombre completo" required>
+                    </div>
+                    <div class="grupo-input">
+                        <input type="email" placeholder="Correo electrónico" required>
+                    </div>
+                    <div class="grupo-input">
+                        <textarea rows="6" placeholder="Escribe tu mensaje..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primario">
+                        <i class="fa-solid fa-paper-plane" style="margin-right:8px;"></i>Enviar mensaje
+                    </button>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+   
+
+    <footer class="footer">
+        <div class="contenedor">
+
+            <div class="footer-contenido">
+                <div class="footer-logo">
+                    <h3>Estefany Pincha</h3>
+                    <p>Ingeniería en Software · Diseño Web</p>
+                </div>
+                <div class="footer-redes">
+
+                    <a href="https://www.linkedin.com/in/estefany-anahi-pincha-llanos-b706a5407/" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="https://github.com/EstefanyPincha" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                    <a href="https://wa.me/593939553000" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-copy">
+                <p> &copy; 2026 Estefany Pincha Llanos. Todos los derechos reservados.</p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
